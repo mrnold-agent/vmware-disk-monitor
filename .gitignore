@@ -1,0 +1,6 @@
+# go build -o vmware-disk-monitor .
+vmware-disk-monitor
+disk-monitor
+
+# Local debug / test logs
+*.log
