@@ -1,6 +1,6 @@
-module vmware-disk-monitor
+module github.com/mrnold-agent/vmware-disk-monitor
 
-go 1.24.9
+go 1.26
 
 require github.com/vmware/govmomi v0.52.0
 
